@@ -1,0 +1,6906 @@
+{
+  "awayTeam": {
+    "name": "Lakers",
+    "tricode": "LAL"
+  },
+  "gameId": "0022600315",
+  "homeTeam": {
+    "name": "Rockets",
+    "tricode": "HOU"
+  },
+  "players": [
+    {
+      "name": "Jabari Smith Jr.",
+      "playerId": "1631095",
+      "position": "PF",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "10:39",
+              "description": "J. Smith Jr. personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "7:47",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "7:28",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "6:29",
+              "description": "MISS J. Smith Jr. 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.427,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -234,
+                "y": -10
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "6:01",
+              "description": "J. Smith Jr. finger roll Layup (2 PTS) (A. Sengun 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "finger roll",
+                "dist": 1.202,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 7,
+                "y": 10
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.0,
+          "outTime": "4:59",
+          "period": 1,
+          "plusMinus": -2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 1,
+            "pts": 2,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:28",
+              "description": "J. Smith Jr. 17' Jump Shot (4 PTS) (A. Sengun 4 AST)",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 17.266,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 134,
+                "y": 109
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:57",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "7:44",
+              "description": "J. Smith Jr. 17' Jump Shot (6 PTS) (M. Smart 3 AST)",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 17.915,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "right",
+                "x": -179,
+                "y": -14
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "6:53",
+              "description": "J. Smith Jr. running DUNK (8 PTS) (M. Smart 4 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running",
+                "dist": 3.335,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "right",
+                "x": 3,
+                "y": 33
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.1,
+          "outTime": "5:55",
+          "period": 2,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 3,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 6,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "1:26",
+              "description": "J. Smith Jr. 27' 3PT  (11 PTS) (F. VanVleet 3 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 27.105,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 161,
+                "y": 218
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "2:42",
+          "minutes": 2.7,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": 3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 3,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "9:57",
+              "description": "J. Smith Jr. STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "9:27",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "8:22",
+              "description": "J. Smith Jr. 3PT step back (14 PTS) (F. VanVleet 6 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "step back",
+                "dist": 23.984,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "left",
+                "x": -157,
+                "y": 182
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "5:50",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:4)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "5:37",
+              "description": "MISS J. Smith Jr. 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.684,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 233,
+                "y": 41
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "4:31",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:5)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.6,
+          "outTime": "4:24",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 3,
+            "reb": 3,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [],
+          "inTime": "0:05",
+          "minutes": 0.1,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:56",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:6)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "9:25",
+              "description": "MISS J. Smith Jr. 24' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 24.965,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "left",
+                "x": -137,
+                "y": 208
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:00",
+              "description": "J. Smith Jr. REBOUND (Off:1 Def:7)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:54",
+              "description": "J. Smith Jr. REBOUND (Off:2 Def:7)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "3:51",
+              "description": "MISS J. Smith Jr. putback Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "putback",
+                "dist": 3.58,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -33,
+                "y": 13
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "3:38",
+              "description": "J. Smith Jr. Free Throw 1 of 2 (15 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "3:38",
+              "description": "J. Smith Jr. Free Throw 2 of 2 (16 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "3:03",
+              "description": "J. Smith Jr. REBOUND (Off:2 Def:8)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:38",
+              "description": "J. Smith Jr. REBOUND (Off:2 Def:9)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:35",
+              "description": "J. Smith Jr. Free Throw 1 of 2 (17 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:35",
+              "description": "J. Smith Jr. Free Throw 2 of 2 (18 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 4,
+            "ftm": 4,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 4,
+            "reb": 5,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Amen Thompson",
+      "playerId": "1641708",
+      "position": "SG",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:36",
+              "description": "MISS A. Thompson driving Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 3.573,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -26,
+                "y": 24
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "9:02",
+              "description": "A. Thompson personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "8:38",
+              "description": "MISS A. Thompson driving Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 1.877,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 10,
+                "y": 16
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "8:38",
+              "description": "A. Thompson REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "8:36",
+              "description": "A. Thompson step out-of-bounds TURNOVER (1 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.0,
+          "outTime": "4:59",
+          "period": 1,
+          "plusMinus": -2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 1,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:09",
+              "description": "A. Thompson REBOUND (Off:1 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "6:10",
+              "description": "A. Thompson 25' 3PT  (3 PTS) (F. VanVleet 1 AST)",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 25.383,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 237,
+                "y": 92
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:40",
+              "description": "A. Thompson 3PT  (6 PTS) (F. VanVleet 2 AST)",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 23.408,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": -234,
+                "y": -2
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:22",
+              "description": "A. Thompson running Layup (8 PTS) (T. Eason 1 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running",
+                "dist": 1.561,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "right",
+                "x": 7,
+                "y": 14
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "4:03",
+              "description": "A. Thompson shooting personal FOUL (2 PF) (Don\u010di\u0107 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "3:34",
+              "description": "A. Thompson REBOUND (Off:1 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:28",
+              "description": "A. Thompson running reverse Layup (10 PTS) (A. Sengun 5 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running reverse",
+                "dist": 2.466,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "right",
+                "x": -11,
+                "y": 22
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "3:13",
+              "description": "A. Thompson REBOUND (Off:1 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:48",
+              "description": "A. Thompson driving DUNK (12 PTS) (F. VanVleet 4 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 2.98,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -10,
+                "y": 28
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 2,
+            "fga": 5,
+            "fgm": 5,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 12,
+            "reb": 3,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:53",
+              "description": "A. Thompson driving finger roll Layup (14 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving finger roll",
+                "dist": 0.988,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 6,
+                "y": 8
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "7:51",
+              "description": "A. Thompson running DUNK (16 PTS) (F. VanVleet 7 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running",
+                "dist": 1.828,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "left",
+                "x": -7,
+                "y": 17
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "7:21",
+              "description": "A. Thompson alley-oop Layup (18 PTS) (F. VanVleet 8 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "alley-oop",
+                "dist": 1.566,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 16,
+                "y": 2
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "6:38",
+              "description": "A. Thompson REBOUND (Off:2 Def:3)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "6:27",
+              "description": "MISS A. Thompson Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 2.735,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 16,
+                "y": 22
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "6:12",
+              "description": "A. Thompson REBOUND (Off:2 Def:4)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.6,
+          "outTime": "4:24",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 3,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 6,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [],
+          "inTime": "0:05",
+          "minutes": 0.1,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:13",
+              "description": "A. Thompson cutting Layup (20 PTS) (A. Sengun 7 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "cutting",
+                "dist": 1.282,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 9,
+                "y": 9
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:13",
+              "description": "A. Thompson Free Throw 1 of 1 (21 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "6:08",
+              "description": "MISS A. Thompson 10' step back Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 10.992,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -57,
+                "y": 94
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "3:12",
+              "description": "MISS A. Thompson Free Throw 1 of 2",
+              "type": "missFT"
+            },
+            {
+              "clock": "3:12",
+              "description": "A. Thompson Free Throw 2 of 2 (22 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 3,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 4,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Fred VanVleet",
+      "playerId": "1627832",
+      "position": "PG",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "10:53",
+              "description": "MISS F. VanVleet 18' pullup Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 18.333,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 14,
+                "y": 183
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.2,
+          "outTime": "3:45",
+          "period": 1,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:09",
+              "description": "F. VanVleet BLOCK (1 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "7:57",
+              "description": "MISS F. VanVleet 31' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 31.935,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -170,
+                "y": 270
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "1:54",
+              "description": "MISS F. VanVleet 24' 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 24.178,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": 237,
+                "y": 50
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "9:00",
+          "minutes": 9.0,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": 1,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 2,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:06",
+              "description": "F. VanVleet personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "9:10",
+              "description": "F. VanVleet 25' 3PT pullup (3 PTS) (A. Sengun 6 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "pullup",
+                "dist": 25.661,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -174,
+                "y": 188
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "7:54",
+              "description": "F. VanVleet STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "6:38",
+              "description": "MISS F. VanVleet 24' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 24.766,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 180,
+                "y": 170
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "4:26",
+              "description": "F. VanVleet lost ball TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "4:24",
+              "description": "F. VanVleet personal FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "3:35",
+              "description": "F. VanVleet 26' 3PT  (6 PTS) (T. Eason 2 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 26.034,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": 237,
+                "y": 107
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 9.2,
+          "outTime": "2:47",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 3,
+            "fg3m": 2,
+            "fga": 3,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 2,
+            "pts": 6,
+            "reb": 0,
+            "stl": 1,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:46",
+              "description": "MISS F. VanVleet 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.916,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -132,
+                "y": 199
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "1:48",
+              "description": "F. VanVleet shooting personal FOUL (3 PF) (Don\u010di\u0107 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:25",
+              "description": "F. VanVleet driving Layup (8 PTS) (A. Thompson 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 2.276,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 19,
+                "y": 13
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "0:29",
+              "description": "F. VanVleet REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:26",
+              "description": "MISS F. VanVleet Free Throw 1 of 2",
+              "type": "missFT"
+            },
+            {
+              "clock": "0:26",
+              "description": "F. VanVleet Free Throw 2 of 2 (9 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "5:08",
+          "minutes": 5.1,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": -7,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 2,
+            "ftm": 1,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 3,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Alperen Sengun",
+      "playerId": "1630578",
+      "position": "C",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:06",
+              "description": "A. Sengun REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "9:18",
+              "description": "A. Sengun 11' turnaround fadeaway Jump Shot (2 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 11.891,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -14,
+                "y": 118
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:48",
+              "description": "A. Sengun BLOCK (1 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "7:47",
+              "description": "MISS A. Sengun 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.235,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 232,
+                "y": 20
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:01",
+              "description": "MISS A. Sengun 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.33,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 233,
+                "y": -7
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "4:59",
+              "description": "A. Sengun driving Layup (4 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 1.612,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -11,
+                "y": 12
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "4:59",
+              "description": "A. Sengun Free Throw 1 of 1 (5 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.9,
+          "outTime": "3:08",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 2,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 2,
+            "fta": 1,
+            "ftm": 1,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 5,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "0:24",
+              "description": "A. Sengun REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "0:40",
+          "minutes": 0.7,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:19",
+              "description": "MISS A. Sengun 12' Jump Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 12.403,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -3,
+                "y": 124
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "10:04",
+              "description": "A. Sengun STEAL (1 STL)",
+              "type": "Steal"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.0,
+          "outTime": "9:00",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:20",
+              "description": "MISS A. Sengun turnaround Hook",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "turnaround",
+                "dist": 4.249,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 1,
+                "y": 42
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:21",
+              "description": "A. Sengun turnaround Hook (7 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "turnaround",
+                "dist": 3.325,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -11,
+                "y": 32
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "4:03",
+          "minutes": 4.0,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:27",
+              "description": "A. Sengun charge offensive FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "11:27",
+              "description": "A. Sengun offensive foul TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "10:24",
+              "description": "A. Sengun driving Hook (9 PTS) (F. VanVleet 5 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 1.517,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 0,
+                "y": 15
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "9:51",
+              "description": "A. Sengun running finger roll Layup (11 PTS) (J. Smith Jr. 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running finger roll",
+                "dist": 1.689,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "left",
+                "x": -1,
+                "y": 17
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "6:01",
+              "description": "A. Sengun bad pass out-of-bounds TURNOVER (2 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "4:59",
+              "description": "A. Sengun 26' 3PT  (14 PTS) (F. VanVleet 9 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 26.684,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -168,
+                "y": 208
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.6,
+          "outTime": "4:24",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 3,
+            "fgm": 3,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 7,
+            "reb": 0,
+            "stl": 0,
+            "tov": 2
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:40",
+              "description": "A. Sengun Free Throw 1 of 2 (15 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "10:40",
+              "description": "A. Sengun Free Throw 2 of 2 (16 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "8:47",
+              "description": "A. Sengun Layup (18 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 2.766,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 23,
+                "y": 15
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:47",
+              "description": "A. Sengun Free Throw 1 of 1 (19 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "8:01",
+              "description": "A. Sengun personal FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "6:53",
+              "description": "A. Sengun running alley-oop DUNK (21 PTS) (A. Thompson 1 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "running alley-oop",
+                "dist": 1.979,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "left",
+                "x": 20,
+                "y": -1
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "5:38",
+              "description": "A. Sengun driving DUNK (23 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 1.002,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 10,
+                "y": 3
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "4:06",
+              "description": "A. Sengun REBOUND (Off:0 Def:3)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.8,
+          "outTime": "3:12",
+          "period": 4,
+          "plusMinus": 7,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 3,
+            "fta": 3,
+            "ftm": 3,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 9,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "1:59",
+              "description": "MISS A. Sengun Free Throw 1 of 2",
+              "type": "missFT"
+            },
+            {
+              "clock": "1:59",
+              "description": "A. Sengun Free Throw 2 of 2 (24 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:54",
+              "description": "A. Sengun driving Layup (26 PTS) (F. VanVleet 10 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 3.772,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 35,
+                "y": 14
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "0:29",
+              "description": "A. Sengun BLOCK (2 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "0:10",
+              "description": "MISS A. Sengun Free Throw 1 of 2",
+              "type": "missFT"
+            },
+            {
+              "clock": "0:10",
+              "description": "A. Sengun Free Throw 2 of 2 (27 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "2:32",
+          "minutes": 2.5,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 4,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 4,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Clint Capela",
+      "playerId": "203991",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "2:58",
+              "description": "C. Capela cutting Layup (2 PTS) (M. Smart 1 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "cutting",
+                "dist": 1.916,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -6,
+                "y": 18
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "2:58",
+              "description": "MISS C. Capela Free Throw 1 of 1",
+              "type": "missFT"
+            },
+            {
+              "clock": "2:10",
+              "description": "C. Capela REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            }
+          ],
+          "inTime": "3:08",
+          "minutes": 2.5,
+          "outTime": "0:40",
+          "period": 1,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 1,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 2,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "7:00",
+              "description": "C. Capela REBOUND (Off:1 Def:1)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "9:00",
+          "minutes": 5.0,
+          "outTime": "4:03",
+          "period": 2,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "0:53",
+              "description": "C. Capela REBOUND (Off:2 Def:1)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "0:34",
+              "description": "C. Capela REBOUND (Off:2 Def:2)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "4:24",
+          "minutes": 4.3,
+          "outTime": "0:05",
+          "period": 3,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 0,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Tari Eason",
+      "playerId": "1631106",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "2:10",
+              "description": "MISS T. Eason 10' turnaround fadeaway Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 10.225,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -73,
+                "y": 72
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:06",
+              "description": "T. Eason alley-oop DUNK (2 PTS) (M. Smart 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "alley-oop",
+                "dist": 2.323,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 2,
+                "y": 23
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "4:59",
+          "minutes": 5.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "5:08",
+              "description": "MISS T. Eason 9' pullup Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 9.441,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 48,
+                "y": 81
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "4:27",
+              "description": "T. Eason BLOCK (1 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "4:27",
+              "description": "T. Eason REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:49",
+              "description": "T. Eason traveling TURNOVER (1 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "5:55",
+          "minutes": 3.2,
+          "outTime": "2:42",
+          "period": 2,
+          "plusMinus": -2,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "3:48",
+              "description": "T. Eason REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "2:42",
+              "description": "T. Eason personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "2:25",
+              "description": "T. Eason REBOUND (Off:0 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:47",
+              "description": "MISS T. Eason Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 1.573,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -16,
+                "y": -2
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "4:24",
+          "minutes": 4.4,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:46",
+              "description": "T. Eason REBOUND (Off:1 Def:3)",
+              "type": "OffReb"
+            }
+          ],
+          "inTime": "3:38",
+          "minutes": 1.1,
+          "outTime": "2:32",
+          "period": 4,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Kevin Durant",
+      "playerId": "201142",
+      "position": "SF",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "10:32",
+              "description": "K. Durant REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "10:20",
+              "description": "MISS K. Durant driving Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 2.81,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 24,
+                "y": 15
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "9:50",
+              "description": "K. Durant 3PT  (3 PTS) (A. Sengun 1 AST)",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 23.675,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 237,
+                "y": 10
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "9:31",
+              "description": "K. Durant REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "7:38",
+              "description": "K. Durant 6' turnaround Jump Shot (5 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "turnaround",
+                "dist": 6.314,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 42,
+                "y": 48
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "5:31",
+              "description": "K. Durant 28' 3PT  (8 PTS) (J. Smith Jr. 1 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 28.06,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": -124,
+                "y": 252
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:36",
+              "description": "K. Durant lost ball TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "3:37",
+              "description": "K. Durant STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "2:04",
+              "description": "K. Durant 10' pullup Jump Shot (10 PTS) (C. Capela 1 AST)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": true,
+                "descriptor": "pullup",
+                "dist": 10.808,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 40,
+                "y": 100
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 2,
+            "fga": 5,
+            "fgm": 4,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 10,
+            "reb": 2,
+            "stl": 1,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "3:05",
+              "description": "K. Durant bad pass TURNOVER (2 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "1:02",
+              "description": "K. Durant REBOUND (Off:0 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:36",
+              "description": "K. Durant shooting personal FOUL (1 PF) (Grimes 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:01",
+              "description": "K. Durant REBOUND (Off:0 Def:4)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "5:55",
+          "minutes": 5.9,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": 1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 2,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:36",
+              "description": "K. Durant bad pass TURNOVER (3 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "8:33",
+              "description": "K. Durant STEAL (2 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "4:02",
+              "description": "K. Durant Free Throw 1 of 2 (11 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "4:02",
+              "description": "K. Durant Free Throw 2 of 2 (12 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "2:47",
+              "description": "K. Durant 8' pullup Jump Shot (14 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 8.88,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -16,
+                "y": 87
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "2:47",
+              "description": "K. Durant Free Throw 1 of 1 (15 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "2:11",
+              "description": "K. Durant bad pass TURNOVER (4 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "2:01",
+              "description": "K. Durant offensive FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "2:01",
+              "description": "K. Durant offensive foul TURNOVER (5 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "0:27",
+              "description": "K. Durant bad pass TURNOVER (6 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 3,
+            "ftm": 3,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 5,
+            "reb": 0,
+            "stl": 1,
+            "tov": 4
+          }
+        },
+        {
+          "events": [],
+          "inTime": "2:32",
+          "minutes": 1.9,
+          "outTime": "0:35",
+          "period": 4,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Reed Sheppard",
+      "playerId": "1642263",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "3:30",
+              "description": "R. Sheppard 3PT  (3 PTS) (A. Sengun 3 AST)",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 23.795,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": -237,
+                "y": -16
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "1:04",
+              "description": "MISS R. Sheppard 30' pullup 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 30.134,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -178,
+                "y": 243
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "0:01",
+              "description": "R. Sheppard BLOCK (1 BLK)",
+              "type": "Block"
+            }
+          ],
+          "inTime": "3:45",
+          "minutes": 3.8,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 3,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 2,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 3,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "9:59",
+              "description": "MISS R. Sheppard running finger roll Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "running finger roll",
+                "dist": 2.738,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "right",
+                "x": -19,
+                "y": 20
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "9:46",
+              "description": "MISS R. Sheppard 28' pullup 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 28.734,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": 129,
+                "y": 257
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "9:16",
+              "description": "R. Sheppard 12' floating Jump Shot (5 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "floating",
+                "dist": 12.613,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -23,
+                "y": 124
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.0,
+          "outTime": "9:00",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:08",
+              "description": "R. Sheppard shooting personal FOUL (1 PF) (Williams 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:26",
+              "description": "MISS R. Sheppard 17' driving floating Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 17.005,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 35,
+                "y": 166
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "1:15",
+              "description": "R. Sheppard REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "2:47",
+          "minutes": 2.7,
+          "outTime": "0:05",
+          "period": 3,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:46",
+              "description": "R. Sheppard 24' 3PT pullup (8 PTS) (M. Smart 5 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "pullup",
+                "dist": 24.752,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -174,
+                "y": 177
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "11:22",
+              "description": "R. Sheppard STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "11:20",
+              "description": "R. Sheppard Free Throw 1 of 2 (9 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "11:20",
+              "description": "R. Sheppard Free Throw 2 of 2 (10 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "10:08",
+              "description": "MISS R. Sheppard 33' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 33.584,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -65,
+                "y": 329
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:32",
+              "description": "R. Sheppard 27' 3PT  (13 PTS) (A. Sengun 8 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 27.208,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": 148,
+                "y": 229
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.9,
+          "outTime": "5:08",
+          "period": 4,
+          "plusMinus": 11,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 3,
+            "fg3m": 2,
+            "fga": 3,
+            "fgm": 2,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 8,
+            "reb": 0,
+            "stl": 1,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Marcus Smart",
+      "playerId": "203935",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "4:13",
+              "description": "MISS M. Smart 27' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 27.845,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -232,
+                "y": 153
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "2:35",
+              "description": "M. Smart shooting personal FOUL (1 PF) (Grimes 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:35",
+              "description": "M. Smart driving reverse Layup (2 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving reverse",
+                "dist": 3.764,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -24,
+                "y": 29
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "0:44",
+              "description": "M. Smart bad pass TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "0:40",
+              "description": "M. Smart shooting personal FOUL (2 PF) (Don\u010di\u0107 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:33",
+              "description": "M. Smart lost ball TURNOVER (2 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "4:59",
+          "minutes": 5.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 2,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 2
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:49",
+              "description": "MISS M. Smart 28' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 28.482,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -233,
+                "y": 163
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "8:47",
+              "description": "MISS M. Smart 12' pullup Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 12.147,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -1,
+                "y": 121
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "8:17",
+              "description": "MISS M. Smart 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.957,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -239,
+                "y": -15
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:22",
+              "description": "M. Smart shooting personal FOUL (3 PF) (Reaves 3 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "7:10",
+              "description": "MISS M. Smart 13' pullup Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 13.347,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 133,
+                "y": -9
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "5:55",
+              "description": "M. Smart BLOCK (1 BLK)",
+              "type": "Block"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.1,
+          "outTime": "5:55",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 2,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "0:53",
+              "description": "MISS M. Smart turnaround fadeaway Shot",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 2.786,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 7,
+                "y": 27
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "4:24",
+          "minutes": 4.4,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "9:46",
+              "description": "M. Smart STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "5:13",
+              "description": "M. Smart REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "5:08",
+              "description": "M. Smart step out-of-bounds TURNOVER (3 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "4:28",
+              "description": "MISS M. Smart 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 22.815,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -228,
+                "y": 1
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "3:54",
+              "description": "MISS M. Smart 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 22.069,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -221,
+                "y": 7
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.4,
+          "outTime": "3:38",
+          "period": 4,
+          "plusMinus": 5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 1,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:40",
+              "description": "MISS M. Smart 25' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 25.921,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": 208,
+                "y": 155
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "3:12",
+          "minutes": 0.7,
+          "outTime": "2:32",
+          "period": 4,
+          "plusMinus": 1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [],
+          "inTime": "0:35",
+          "minutes": 0.6,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "HOU"
+    },
+    {
+      "name": "Jake LaRavia",
+      "playerId": "1631222",
+      "position": "PF",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:10",
+              "description": "J. LaRavia REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "8:50",
+              "description": "J. LaRavia REBOUND (Off:2 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "8:48",
+              "description": "MISS J. LaRavia tip Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "tip",
+                "dist": 2.185,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -10,
+                "y": 20
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "8:48",
+              "description": "J. LaRavia REBOUND (Off:3 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "8:47",
+              "description": "J. LaRavia Layup (2 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 0.0,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 0,
+                "y": 0
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "7:01",
+              "description": "J. LaRavia REBOUND (Off:3 Def:1)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.0,
+          "outTime": "4:59",
+          "period": 1,
+          "plusMinus": 2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 3,
+            "pf": 0,
+            "pts": 2,
+            "reb": 4,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "5:42",
+              "description": "MISS J. LaRavia 24' 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 24.805,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": 247,
+                "y": 26
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "5:08",
+              "description": "J. LaRavia REBOUND (Off:3 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:05",
+              "description": "J. LaRavia STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "2:59",
+              "description": "J. LaRavia REBOUND (Off:4 Def:2)",
+              "type": "OffReb"
+            }
+          ],
+          "inTime": "7:45",
+          "minutes": 5.0,
+          "outTime": "2:42",
+          "period": 2,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 0,
+            "reb": 2,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "6:27",
+              "description": "J. LaRavia REBOUND (Off:4 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "5:50",
+              "description": "MISS J. LaRavia 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.666,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": 237,
+                "y": 7
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.6,
+          "outTime": "4:24",
+          "period": 3,
+          "plusMinus": -5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:24",
+              "description": "J. LaRavia loose ball personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "5:53",
+              "description": "J. LaRavia charge offensive FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "5:53",
+              "description": "J. LaRavia offensive foul TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "4:55",
+              "description": "J. LaRavia 28' 3PT  (5 PTS) (L. Don\u010di\u0107 8 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 28.081,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": -97,
+                "y": 263
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:06",
+              "description": "MISS J. LaRavia reverse Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "reverse",
+                "dist": 1.074,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -2,
+                "y": 11
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "8:44",
+          "minutes": 5.1,
+          "outTime": "3:38",
+          "period": 4,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 2,
+            "pts": 3,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Matisse Thybulle",
+      "playerId": "1629680",
+      "position": "SF",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "10:59",
+              "description": "M. Thybulle personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "10:20",
+              "description": "M. Thybulle REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "6:49",
+              "description": "M. Thybulle 24' 3PT  (3 PTS) (L. Don\u010di\u0107 3 AST)",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 24.25,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": 242,
+                "y": -3
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "5:41",
+              "description": "M. Thybulle driving Layup (5 PTS) (J. LaRavia 1 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 2.533,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 21,
+                "y": 13
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.0,
+          "outTime": "4:59",
+          "period": 1,
+          "plusMinus": 2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 5,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "8:47",
+              "description": "M. Thybulle REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "7:55",
+              "description": "M. Thybulle loose ball personal FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "7:00",
+              "description": "MISS M. Thybulle 24' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 24.702,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -179,
+                "y": 170
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "6:26",
+              "description": "M. Thybulle REBOUND (Off:1 Def:2)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "6:23",
+              "description": "M. Thybulle tip DUNK (7 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "tip",
+                "dist": 0.0,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 0,
+                "y": 0
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "5:38",
+              "description": "M. Thybulle REBOUND (Off:2 Def:2)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "5:34",
+              "description": "M. Thybulle tip DUNK (9 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "tip",
+                "dist": 0.0,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 0,
+                "y": 0
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "9:00",
+          "minutes": 6.3,
+          "outTime": "2:42",
+          "period": 2,
+          "plusMinus": 2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 2,
+            "pf": 1,
+            "pts": 4,
+            "reb": 3,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:46",
+              "description": "M. Thybulle bad pass out-of-bounds TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "11:30",
+              "description": "M. Thybulle personal FOUL (3 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "8:36",
+              "description": "M. Thybulle STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "7:36",
+              "description": "M. Thybulle 12' driving floating Jump Shot (11 PTS) (L. Don\u010di\u0107 6 AST)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": true,
+                "descriptor": "driving floating",
+                "dist": 12.053,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -63,
+                "y": 103
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "7:10",
+              "description": "M. Thybulle 31' 3PT  (14 PTS) (A. Reaves 3 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 31.192,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": -189,
+                "y": 248
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:31",
+              "description": "MISS M. Thybulle 8' driving floating Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 8.862,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 60,
+                "y": 65
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "4:26",
+              "description": "M. Thybulle STEAL (2 STL)",
+              "type": "Steal"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 7.6,
+          "outTime": "4:24",
+          "period": 3,
+          "plusMinus": -5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 3,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 5,
+            "reb": 0,
+            "stl": 2,
+            "tov": 1
+          }
+        },
+        {
+          "events": [],
+          "inTime": "8:44",
+          "minutes": 1.5,
+          "outTime": "7:12",
+          "period": 4,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Walker Kessler",
+      "playerId": "1631117",
+      "position": "C",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:36",
+              "description": "W. Kessler REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "10:53",
+              "description": "W. Kessler REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "10:20",
+              "description": "W. Kessler BLOCK (1 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "8:54",
+              "description": "W. Kessler REBOUND (Off:1 Def:2)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "8:50",
+              "description": "MISS W. Kessler driving reverse Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving reverse",
+                "dist": 0.229,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 2,
+                "y": 1
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "8:14",
+              "description": "W. Kessler reverse DUNK (2 PTS) (L. Don\u010di\u0107 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "reverse",
+                "dist": 1.014,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -1,
+                "y": -10
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "6:29",
+              "description": "W. Kessler REBOUND (Off:1 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "5:14",
+              "description": "W. Kessler REBOUND (Off:2 Def:3)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "5:11",
+              "description": "W. Kessler putback Layup (4 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "putback",
+                "dist": 0.68,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -1,
+                "y": -7
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "4:13",
+              "description": "W. Kessler REBOUND (Off:2 Def:4)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.2,
+          "outTime": "3:45",
+          "period": 1,
+          "plusMinus": 3,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 2,
+            "pf": 0,
+            "pts": 4,
+            "reb": 6,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:19",
+              "description": "W. Kessler REBOUND (Off:2 Def:5)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "9:59",
+              "description": "W. Kessler REBOUND (Off:2 Def:6)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "8:57",
+              "description": "MISS W. Kessler 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 22.951,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": -222,
+                "y": 57
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "5:55",
+              "description": "MISS W. Kessler cutting Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "cutting",
+                "dist": 3.311,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -18,
+                "y": 28
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.1,
+          "outTime": "5:55",
+          "period": 2,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:20",
+              "description": "W. Kessler REBOUND (Off:2 Def:7)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "1:54",
+              "description": "W. Kessler REBOUND (Off:2 Def:8)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "1:41",
+              "description": "W. Kessler alley-oop DUNK (6 PTS) (L. Don\u010di\u0107 5 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "alley-oop",
+                "dist": 2.148,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -21,
+                "y": 2
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "2:42",
+          "minutes": 2.7,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "6:27",
+              "description": "W. Kessler BLOCK (2 BLK)",
+              "type": "Block"
+            },
+            {
+              "clock": "4:16",
+              "description": "W. Kessler cutting DUNK (8 PTS) (L. Don\u010di\u0107 7 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "cutting",
+                "dist": 1.584,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 3,
+                "y": 16
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.0,
+          "outTime": "4:02",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:40",
+              "description": "W. Kessler shooting personal FOUL (1 PF) (Sengun 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "9:25",
+              "description": "W. Kessler REBOUND (Off:2 Def:9)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "8:47",
+              "description": "W. Kessler shooting personal FOUL (2 PF) (Sengun 1 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "8:13",
+              "description": "W. Kessler shooting personal FOUL (3 PF) (Thompson 1 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "7:53",
+              "description": "W. Kessler cutting DUNK (10 PTS) (A. Reaves 4 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "cutting",
+                "dist": 1.39,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 0,
+                "y": 14
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "6:08",
+              "description": "W. Kessler REBOUND (Off:2 Def:10)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.9,
+          "outTime": "5:08",
+          "period": 4,
+          "plusMinus": -11,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 3,
+            "pts": 2,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Austin Reaves",
+      "playerId": "1630559",
+      "position": "SG",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:06",
+              "description": "MISS A. Reaves 32' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 32.813,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": -43,
+                "y": 325
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "10:32",
+              "description": "MISS A. Reaves driving finger roll Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving finger roll",
+                "dist": 2.719,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 4,
+                "y": 27
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "10:10",
+              "description": "A. Reaves 3PT  (3 PTS) (L. Don\u010di\u0107 1 AST)",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 22.984,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -230,
+                "y": -2
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "3:10",
+              "description": "MISS A. Reaves 27' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 27.448,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -66,
+                "y": 266
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.9,
+          "outTime": "3:08",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 3,
+            "fg3m": 1,
+            "fga": 4,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 3,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:39",
+              "description": "A. Reaves 7' driving floating Jump Shot (5 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 7.806,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 11,
+                "y": 77
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "9:02",
+              "description": "MISS A. Reaves 15' pullup Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 15.147,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 7,
+                "y": 151
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "8:09",
+              "description": "MISS A. Reaves running Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "running",
+                "dist": 2.886,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint",
+                  "fastbreak"
+                ],
+                "side": "left",
+                "x": 27,
+                "y": 9
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "7:22",
+              "description": "A. Reaves Free Throw 1 of 3 (6 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "7:22",
+              "description": "A. Reaves Free Throw 2 of 3 (7 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "7:22",
+              "description": "A. Reaves Free Throw 3 of 3 (8 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "5:38",
+              "description": "MISS A. Reaves 25' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 25.492,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": -72,
+                "y": 245
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.0,
+          "outTime": "4:03",
+          "period": 2,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 1,
+            "fta": 3,
+            "ftm": 3,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 5,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [],
+          "inTime": "2:42",
+          "minutes": 2.7,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:39",
+              "description": "A. Reaves 13' pullup bank Jump Shot (10 PTS)",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup bank",
+                "dist": 13.765,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": -108,
+                "y": 85
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "9:57",
+              "description": "A. Reaves lost ball TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "9:27",
+              "description": "MISS A. Reaves 26' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 26.068,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 200,
+                "y": 168
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 8.0,
+          "outTime": "4:02",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "0:00",
+              "description": "MISS A. Reaves 23' Jump Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.15,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover",
+                  "2ndchance"
+                ],
+                "side": "right",
+                "x": -181,
+                "y": 144
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "0:05",
+          "minutes": 0.1,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "9:10",
+              "description": "A. Reaves 11' driving floating Jump Shot (12 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 11.8,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -48,
+                "y": 108
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:26",
+              "description": "MISS A. Reaves 26' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 26.37,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -229,
+                "y": 131
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:16",
+              "description": "MISS A. Reaves 26' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 26.849,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 132,
+                "y": 234
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "6:35",
+              "description": "A. Reaves 3PT  (15 PTS) (Q. Grimes 3 AST)",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 23.019,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 230,
+                "y": 13
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "3:27",
+              "description": "A. Reaves 26' 3PT step back (18 PTS)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 26.983,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 16,
+                "y": 269
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "3:12",
+              "description": "A. Reaves shooting personal FOUL (1 PF) (Thompson 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "3:03",
+              "description": "MISS A. Reaves driving finger roll Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving finger roll",
+                "dist": 2.133,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 5,
+                "y": 21
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:38",
+              "description": "MISS A. Reaves 27' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 27.707,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "right",
+                "x": -201,
+                "y": 190
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "0:29",
+              "description": "MISS A. Reaves driving Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 2.654,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -11,
+                "y": 24
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 5,
+            "fg3m": 2,
+            "fga": 8,
+            "fgm": 3,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 8,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Luka Don\u010di\u0107",
+      "playerId": "1629029",
+      "position": "PG",
+      "starter": true,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:10",
+              "description": "MISS L. Don\u010di\u0107 17' turnaround fadeaway Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 17.261,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -46,
+                "y": 166
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "9:31",
+              "description": "MISS L. Don\u010di\u0107 25' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 25.994,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -141,
+                "y": 219
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "8:54",
+              "description": "MISS L. Don\u010di\u0107 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 22.692,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -226,
+                "y": 14
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "7:28",
+              "description": "MISS L. Don\u010di\u0107 28' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 28.08,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -179,
+                "y": 216
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "6:15",
+              "description": "L. Don\u010di\u0107 6' driving floating Jump Shot (2 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 6.895,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -1,
+                "y": 69
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "5:14",
+              "description": "MISS L. Don\u010di\u0107 driving floating Shot",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 2.48,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -22,
+                "y": 11
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "4:59",
+              "description": "L. Don\u010di\u0107 shooting personal FOUL (1 PF) (Sengun 1 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "4:36",
+              "description": "L. Don\u010di\u0107 STEAL (1 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "4:29",
+              "description": "L. Don\u010di\u0107 driving floating bank Jump Shot (4 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving floating bank",
+                "dist": 4.479,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 44,
+                "y": 8
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "3:37",
+              "description": "L. Don\u010di\u0107 lost ball TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "2:58",
+              "description": "L. Don\u010di\u0107 shooting personal FOUL (2 PF) (Capela 1 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:50",
+              "description": "L. Don\u010di\u0107 offensive FOUL (3 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:50",
+              "description": "L. Don\u010di\u0107 offensive foul TURNOVER (2 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "0:40",
+              "description": "L. Don\u010di\u0107 Free Throw 1 of 2 (5 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:40",
+              "description": "L. Don\u010di\u0107 Free Throw 2 of 2 (6 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:24",
+              "description": "MISS L. Don\u010di\u0107 28' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 28.672,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "left",
+                "x": -104,
+                "y": 267
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 4,
+            "fg3m": 0,
+            "fga": 8,
+            "fgm": 2,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 3,
+            "pts": 6,
+            "reb": 0,
+            "stl": 1,
+            "tov": 2
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "4:56",
+              "description": "L. Don\u010di\u0107 10' turnaround fadeaway bank Jump Shot (8 PTS)",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway bank",
+                "dist": 10.986,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -100,
+                "y": 45
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "4:27",
+              "description": "MISS L. Don\u010di\u0107 driving Layup - blocked",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 4.64,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -46,
+                "y": 8
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "4:03",
+              "description": "L. Don\u010di\u0107 Free Throw 1 of 2 (9 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "4:03",
+              "description": "L. Don\u010di\u0107 Free Throw 2 of 2 (10 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "3:13",
+              "description": "MISS L. Don\u010di\u0107 25' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 25.206,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -188,
+                "y": 168
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "2:02",
+              "description": "L. Don\u010di\u0107 lost ball out-of-bounds TURNOVER (3 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "1:02",
+              "description": "MISS L. Don\u010di\u0107 11' turnaround fadeaway Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 11.455,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 7,
+                "y": 114
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "5:55",
+          "minutes": 5.9,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 1,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 4,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:09",
+              "description": "L. Don\u010di\u0107 13' turnaround fadeaway Jump Shot (12 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 13.658,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -5,
+                "y": 136
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:53",
+              "description": "L. Don\u010di\u0107 driving finger roll Layup (14 PTS) (J. LaRavia 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving finger roll",
+                "dist": 1.571,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 2,
+                "y": 16
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "8:33",
+              "description": "L. Don\u010di\u0107 bad pass TURNOVER (4 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "7:54",
+              "description": "L. Don\u010di\u0107 lost ball TURNOVER (5 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "6:12",
+              "description": "MISS L. Don\u010di\u0107 24' 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 24.771,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -248,
+                "y": 10
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "5:37",
+              "description": "L. Don\u010di\u0107 REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "5:28",
+              "description": "L. Don\u010di\u0107 26' 3PT step back (17 PTS)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 26.625,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": 165,
+                "y": 209
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "4:02",
+              "description": "L. Don\u010di\u0107 shooting personal FOUL (4 PF) (Durant 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "3:48",
+              "description": "MISS L. Don\u010di\u0107 8' turnaround fadeaway Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 8.994,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 77,
+                "y": 47
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "3:07",
+              "description": "L. Don\u010di\u0107 7' driving floating Jump Shot (19 PTS)",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving floating",
+                "dist": 7.572,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 75,
+                "y": 9
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "2:25",
+              "description": "MISS L. Don\u010di\u0107 17' turnaround fadeaway Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 17.375,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -174,
+                "y": -8
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "1:48",
+              "description": "L. Don\u010di\u0107 28' 3PT  (22 PTS) (S. Mamukelashvili 1 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 28.368,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": -72,
+                "y": 274
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "1:15",
+              "description": "MISS L. Don\u010di\u0107 9' turnaround fadeaway Shot",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "turnaround fadeaway",
+                "dist": 9.987,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 91,
+                "y": 41
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:39",
+              "description": "MISS L. Don\u010di\u0107 12' pullup Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "8-16 ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 12.889,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -68,
+                "y": 110
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 12.0,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 3,
+            "fg3m": 2,
+            "fga": 10,
+            "fgm": 5,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 12,
+            "reb": 1,
+            "stl": 0,
+            "tov": 2
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "7:00",
+              "description": "MISS L. Don\u010di\u0107 29' bank 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "bank",
+                "dist": 29.733,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "right",
+                "x": -217,
+                "y": 203
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "5:13",
+              "description": "MISS L. Don\u010di\u0107 31' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 31.109,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -190,
+                "y": 247
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "3:40",
+              "description": "MISS L. Don\u010di\u0107 31' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 31.327,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": 69,
+                "y": 306
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "2:25",
+              "description": "L. Don\u010di\u0107 turnaround Jump Shot (24 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "turnaround",
+                "dist": 2.805,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 11,
+                "y": 26
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "1:48",
+              "description": "L. Don\u010di\u0107 Free Throw 1 of 2 (25 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "1:48",
+              "description": "L. Don\u010di\u0107 Free Throw 2 of 2 (26 PTS)",
+              "type": "MakeFT"
+            }
+          ],
+          "inTime": "7:12",
+          "minutes": 7.2,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 6,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 3,
+            "fg3m": 0,
+            "fga": 4,
+            "fgm": 1,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 4,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Quentin Grimes",
+      "playerId": "1629656",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "3:47",
+              "description": "MISS Q. Grimes 28' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 28.503,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 198,
+                "y": 205
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "2:35",
+              "description": "MISS Q. Grimes Free Throw 1 of 2",
+              "type": "missFT"
+            },
+            {
+              "clock": "2:35",
+              "description": "Q. Grimes Free Throw 2 of 2 (1 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:01",
+              "description": "MISS Q. Grimes driving Layup - blocked",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 5.643,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 21,
+                "y": 52
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "4:59",
+          "minutes": 5.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": -2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 2,
+            "ftm": 1,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 1,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:59",
+              "description": "MISS Q. Grimes running 3PT",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "running",
+                "dist": 22.666,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover",
+                  "fastbreak"
+                ],
+                "side": "left",
+                "x": -226,
+                "y": 9
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "0:36",
+              "description": "Q. Grimes Free Throw 1 of 2 (2 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:36",
+              "description": "Q. Grimes Free Throw 2 of 2 (3 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "0:01",
+              "description": "MISS Q. Grimes driving Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 2.072,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -21,
+                "y": -2
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "4:03",
+          "minutes": 4.0,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 2,
+            "fgm": 0,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:47",
+              "description": "Q. Grimes shooting personal FOUL (1 PF) (Durant 1 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:47",
+              "description": "Q. Grimes BLOCK (1 BLK)",
+              "type": "Block"
+            }
+          ],
+          "inTime": "4:24",
+          "minutes": 4.4,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 1,
+          "stats": {
+            "ast": 0,
+            "blk": 1,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "1:13",
+              "description": "Q. Grimes 25' 3PT  (6 PTS) (L. Don\u010di\u0107 9 AST)",
+              "shot": {
+                "area": "",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 25.123,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": null,
+                "y": null
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "0:42",
+              "description": "MISS Q. Grimes driving Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 3.916,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 2,
+                "y": 39
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:42",
+              "description": "Q. Grimes REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "0:26",
+              "description": "Q. Grimes take personal FOUL (2 PF) (VanVleet 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:05",
+              "description": "MISS Q. Grimes driving Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving",
+                "dist": 3.226,
+                "made": false,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": -21,
+                "y": 25
+              },
+              "type": "miss2"
+            }
+          ],
+          "inTime": "8:24",
+          "minutes": 8.4,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 2,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 3,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 1,
+            "pts": 3,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "playerId": "1629020",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "2:58",
+              "description": "J. Vanderbilt REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "1:04",
+              "description": "J. Vanderbilt REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:33",
+              "description": "J. Vanderbilt STEAL (1 STL)",
+              "type": "Steal"
+            }
+          ],
+          "inTime": "3:45",
+          "minutes": 3.8,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": -3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 2,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:11",
+              "description": "J. Vanderbilt STEAL (2 STL)",
+              "type": "Steal"
+            },
+            {
+              "clock": "0:47",
+              "description": "J. Vanderbilt REBOUND (Off:0 Def:3)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "4:02",
+          "minutes": 4.0,
+          "outTime": "0:05",
+          "period": 3,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 1,
+            "stl": 1,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Ziaire Williams",
+      "playerId": "1630533",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "1:16",
+              "description": "Z. Williams personal FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:44",
+              "description": "Z. Williams STEAL (1 STL)",
+              "type": "Steal"
+            }
+          ],
+          "inTime": "3:08",
+          "minutes": 3.1,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": 0,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 0,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:40",
+              "description": "Z. Williams REBOUND (Off:1 Def:0)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "10:49",
+              "description": "Z. Williams REBOUND (Off:1 Def:1)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.0,
+          "outTime": "9:00",
+          "period": 2,
+          "plusMinus": 3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 0,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:08",
+              "description": "Z. Williams Free Throw 1 of 2 (1 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "2:08",
+              "description": "Z. Williams Free Throw 2 of 2 (2 PTS)",
+              "type": "MakeFT"
+            },
+            {
+              "clock": "1:39",
+              "description": "Z. Williams personal FOUL (2 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:26",
+              "description": "Z. Williams REBOUND (Off:1 Def:2)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:39",
+              "description": "Z. Williams REBOUND (Off:2 Def:2)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "0:34",
+              "description": "MISS Z. Williams Jump Shot",
+              "shot": {
+                "area": "In The Paint (Non-RA)",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 5.25,
+                "made": false,
+                "qualifiers": [
+                  "2ndchance",
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 26,
+                "y": 46
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "0:27",
+              "description": "Z. Williams STEAL (2 STL)",
+              "type": "Steal"
+            }
+          ],
+          "inTime": "4:02",
+          "minutes": 4.0,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 2,
+            "ftm": 2,
+            "oreb": 1,
+            "pf": 1,
+            "pts": 2,
+            "reb": 2,
+            "stl": 1,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "10:25",
+              "description": "Z. Williams Layup (4 PTS)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 2.728,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "right",
+                "x": 13,
+                "y": 24
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "9:46",
+              "description": "Z. Williams lost ball TURNOVER (1 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.3,
+          "outTime": "8:44",
+          "period": 4,
+          "plusMinus": -5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 2,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "2:40",
+              "description": "Z. Williams REBOUND (Off:2 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "0:02",
+              "description": "Z. Williams 26' 3PT  (7 PTS) (S. Mamukelashvili 2 AST)",
+              "shot": {
+                "area": "",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 26.389,
+                "made": true,
+                "qualifiers": [
+                  "2ndchance"
+                ],
+                "side": "right",
+                "x": null,
+                "y": null
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "3:38",
+          "minutes": 3.6,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 3,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "playerId": "1630572",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "4:50",
+              "description": "S. Mamukelashvili traveling TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "1:26",
+              "description": "S. Mamukelashvili 25' 3PT  (3 PTS) (Q. Grimes 1 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 25.501,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -202,
+                "y": 156
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "0:52",
+              "description": "S. Mamukelashvili driving Layup (5 PTS) (Q. Grimes 2 AST)",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": true,
+                "descriptor": "driving",
+                "dist": 4.841,
+                "made": true,
+                "qualifiers": [
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": 41,
+                "y": 26
+              },
+              "type": "Make2"
+            }
+          ],
+          "inTime": "4:59",
+          "minutes": 5.0,
+          "outTime": "0:00",
+          "period": 1,
+          "plusMinus": -4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 5,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:05",
+              "description": "S. Mamukelashvili 24' 3PT  (8 PTS) (W. Kessler 1 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 24.092,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -199,
+                "y": 136
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "9:46",
+              "description": "S. Mamukelashvili REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "9:32",
+              "description": "S. Mamukelashvili 27' 3PT  (11 PTS) (A. Reaves 1 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 27.129,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": 158,
+                "y": 220
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "8:17",
+              "description": "S. Mamukelashvili REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 4.2,
+          "outTime": "7:45",
+          "period": 2,
+          "plusMinus": 3,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 2,
+            "fga": 2,
+            "fgm": 2,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 6,
+            "reb": 2,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "5:42",
+              "description": "S. Mamukelashvili REBOUND (Off:1 Def:2)",
+              "type": "OffReb"
+            },
+            {
+              "clock": "3:34",
+              "description": "MISS S. Mamukelashvili driving reverse Layup",
+              "shot": {
+                "area": "Restricted Area",
+                "areaDetail": "<8 ft",
+                "assisted": false,
+                "descriptor": "driving reverse",
+                "dist": 2.858,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover",
+                  "pointsinthepaint"
+                ],
+                "side": "left",
+                "x": -23,
+                "y": 17
+              },
+              "type": "miss2"
+            },
+            {
+              "clock": "2:43",
+              "description": "S. Mamukelashvili 3PT  (14 PTS) (L. Don\u010di\u0107 4 AST)",
+              "shot": {
+                "area": "Left Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 22.904,
+                "made": true,
+                "qualifiers": [
+                  "fromturnover",
+                  "2ndchance"
+                ],
+                "side": "left",
+                "x": -228,
+                "y": 20
+              },
+              "type": "Make3"
+            }
+          ],
+          "inTime": "5:55",
+          "minutes": 5.9,
+          "outTime": "0:00",
+          "period": 2,
+          "plusMinus": -1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 2,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 0,
+            "pts": 3,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "0:08",
+              "description": "MISS S. Mamukelashvili 3PT",
+              "shot": {
+                "area": "Right Corner 3",
+                "areaDetail": "16-24 ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 23.428,
+                "made": false,
+                "qualifiers": [
+                  "fromturnover"
+                ],
+                "side": "right",
+                "x": 225,
+                "y": 66
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "4:24",
+          "minutes": 4.4,
+          "outTime": "0:00",
+          "period": 3,
+          "plusMinus": 1,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 0
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:22",
+              "description": "S. Mamukelashvili bad pass TURNOVER (2 TO)",
+              "type": "TO"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.3,
+          "outTime": "8:44",
+          "period": 4,
+          "plusMinus": -5,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 0,
+            "fg3m": 0,
+            "fga": 0,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 0,
+            "pts": 0,
+            "reb": 0,
+            "stl": 0,
+            "tov": 1
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "4:28",
+              "description": "S. Mamukelashvili REBOUND (Off:1 Def:3)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:51",
+              "description": "S. Mamukelashvili REBOUND (Off:1 Def:4)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "3:38",
+              "description": "S. Mamukelashvili loose ball personal FOUL (1 PF) (Smith Jr. 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "1:59",
+              "description": "S. Mamukelashvili shooting personal FOUL (2 PF) (Sengun 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:35",
+              "description": "S. Mamukelashvili personal FOUL (3 PF) (Smith Jr. 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:20",
+              "description": "S. Mamukelashvili 30' 3PT  (17 PTS) (Q. Grimes 4 AST)",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": true,
+                "descriptor": "",
+                "dist": 30.328,
+                "made": true,
+                "qualifiers": [],
+                "side": "right",
+                "x": -189,
+                "y": 237
+              },
+              "type": "Make3"
+            },
+            {
+              "clock": "0:10",
+              "description": "S. Mamukelashvili shooting personal FOUL (4 PF) (Sengun 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "0:05",
+              "description": "S. Mamukelashvili REBOUND (Off:2 Def:4)",
+              "type": "OffReb"
+            }
+          ],
+          "inTime": "5:08",
+          "minutes": 5.1,
+          "outTime": "0:00",
+          "period": 4,
+          "plusMinus": 7,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 1,
+            "fga": 1,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 1,
+            "pf": 4,
+            "pts": 3,
+            "reb": 3,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    },
+    {
+      "name": "Collin Sexton",
+      "playerId": "1629012",
+      "position": "",
+      "starter": false,
+      "stints": [
+        {
+          "events": [
+            {
+              "clock": "11:40",
+              "description": "MISS C. Sexton 25' 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "",
+                "dist": 25.805,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": -161,
+                "y": 202
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "11:34",
+              "description": "C. Sexton step out-of-bounds TURNOVER (1 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "10:04",
+              "description": "C. Sexton bad pass TURNOVER (2 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "9:54",
+              "description": "C. Sexton charge offensive FOUL (1 PF)",
+              "type": "PF"
+            },
+            {
+              "clock": "9:54",
+              "description": "C. Sexton offensive foul TURNOVER (3 TO)",
+              "type": "TO"
+            },
+            {
+              "clock": "8:30",
+              "description": "C. Sexton 15' pullup Jump Shot (2 PTS) (A. Reaves 2 AST)",
+              "shot": {
+                "area": "Mid-Range",
+                "areaDetail": "8-16 ft",
+                "assisted": true,
+                "descriptor": "pullup",
+                "dist": 15.274,
+                "made": true,
+                "qualifiers": [],
+                "side": "left",
+                "x": -153,
+                "y": 8
+              },
+              "type": "Make2"
+            },
+            {
+              "clock": "7:10",
+              "description": "C. Sexton REBOUND (Off:0 Def:1)",
+              "type": "DefReb"
+            },
+            {
+              "clock": "6:26",
+              "description": "MISS C. Sexton 28' pullup 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "pullup",
+                "dist": 28.206,
+                "made": false,
+                "qualifiers": [],
+                "side": "left",
+                "x": 108,
+                "y": 261
+              },
+              "type": "miss3"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 6.1,
+          "outTime": "5:55",
+          "period": 2,
+          "plusMinus": 4,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 2,
+            "fg3m": 0,
+            "fga": 3,
+            "fgm": 1,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 2,
+            "reb": 1,
+            "stl": 0,
+            "tov": 3
+          }
+        },
+        {
+          "events": [
+            {
+              "clock": "11:20",
+              "description": "C. Sexton shooting personal FOUL (2 PF) (Sheppard 2 FT)",
+              "type": "PF"
+            },
+            {
+              "clock": "10:56",
+              "description": "MISS C. Sexton 28' step back 3PT",
+              "shot": {
+                "area": "Above the Break 3",
+                "areaDetail": "24+ ft",
+                "assisted": false,
+                "descriptor": "step back",
+                "dist": 28.239,
+                "made": false,
+                "qualifiers": [],
+                "side": "right",
+                "x": -137,
+                "y": 247
+              },
+              "type": "miss3"
+            },
+            {
+              "clock": "10:08",
+              "description": "C. Sexton REBOUND (Off:0 Def:2)",
+              "type": "DefReb"
+            }
+          ],
+          "inTime": "12:00",
+          "minutes": 3.6,
+          "outTime": "8:24",
+          "period": 4,
+          "plusMinus": -6,
+          "stats": {
+            "ast": 0,
+            "blk": 0,
+            "fg3a": 1,
+            "fg3m": 0,
+            "fga": 1,
+            "fgm": 0,
+            "fta": 0,
+            "ftm": 0,
+            "oreb": 0,
+            "pf": 1,
+            "pts": 0,
+            "reb": 1,
+            "stl": 0,
+            "tov": 0
+          }
+        }
+      ],
+      "team": "LAL"
+    }
+  ],
+  "scoreChanges": [
+    {
+      "awayScore": 0,
+      "homeScore": 0,
+      "ts": 0.0
+    },
+    {
+      "awayScore": 3,
+      "homeScore": 0,
+      "ts": 1.83
+    },
+    {
+      "awayScore": 3,
+      "homeScore": 3,
+      "ts": 2.17
+    },
+    {
+      "awayScore": 3,
+      "homeScore": 5,
+      "ts": 2.7
+    },
+    {
+      "awayScore": 5,
+      "homeScore": 5,
+      "ts": 3.22
+    },
+    {
+      "awayScore": 7,
+      "homeScore": 5,
+      "ts": 3.77
+    },
+    {
+      "awayScore": 7,
+      "homeScore": 7,
+      "ts": 4.37
+    },
+    {
+      "awayScore": 10,
+      "homeScore": 7,
+      "ts": 5.18
+    },
+    {
+      "awayScore": 12,
+      "homeScore": 7,
+      "ts": 5.75
+    },
+    {
+      "awayScore": 12,
+      "homeScore": 9,
+      "ts": 5.98
+    },
+    {
+      "awayScore": 14,
+      "homeScore": 9,
+      "ts": 6.32
+    },
+    {
+      "awayScore": 14,
+      "homeScore": 12,
+      "ts": 6.48
+    },
+    {
+      "awayScore": 16,
+      "homeScore": 12,
+      "ts": 6.82
+    },
+    {
+      "awayScore": 16,
+      "homeScore": 14,
+      "ts": 7.02
+    },
+    {
+      "awayScore": 16,
+      "homeScore": 15,
+      "ts": 7.02
+    },
+    {
+      "awayScore": 18,
+      "homeScore": 15,
+      "ts": 7.52
+    },
+    {
+      "awayScore": 18,
+      "homeScore": 18,
+      "ts": 8.5
+    },
+    {
+      "awayScore": 18,
+      "homeScore": 20,
+      "ts": 9.03
+    },
+    {
+      "awayScore": 19,
+      "homeScore": 20,
+      "ts": 9.42
+    },
+    {
+      "awayScore": 19,
+      "homeScore": 22,
+      "ts": 9.93
+    },
+    {
+      "awayScore": 19,
+      "homeScore": 24,
+      "ts": 10.42
+    },
+    {
+      "awayScore": 22,
+      "homeScore": 24,
+      "ts": 10.57
+    },
+    {
+      "awayScore": 24,
+      "homeScore": 24,
+      "ts": 11.13
+    },
+    {
+      "awayScore": 25,
+      "homeScore": 24,
+      "ts": 11.33
+    },
+    {
+      "awayScore": 26,
+      "homeScore": 24,
+      "ts": 11.33
+    },
+    {
+      "awayScore": 26,
+      "homeScore": 26,
+      "ts": 11.9
+    },
+    {
+      "awayScore": 29,
+      "homeScore": 26,
+      "ts": 12.92
+    },
+    {
+      "awayScore": 31,
+      "homeScore": 26,
+      "ts": 13.35
+    },
+    {
+      "awayScore": 31,
+      "homeScore": 28,
+      "ts": 13.53
+    },
+    {
+      "awayScore": 34,
+      "homeScore": 28,
+      "ts": 14.47
+    },
+    {
+      "awayScore": 34,
+      "homeScore": 30,
+      "ts": 14.73
+    },
+    {
+      "awayScore": 36,
+      "homeScore": 30,
+      "ts": 15.5
+    },
+    {
+      "awayScore": 36,
+      "homeScore": 32,
+      "ts": 16.27
+    },
+    {
+      "awayScore": 37,
+      "homeScore": 32,
+      "ts": 16.63
+    },
+    {
+      "awayScore": 38,
+      "homeScore": 32,
+      "ts": 16.63
+    },
+    {
+      "awayScore": 39,
+      "homeScore": 32,
+      "ts": 16.63
+    },
+    {
+      "awayScore": 39,
+      "homeScore": 34,
+      "ts": 17.12
+    },
+    {
+      "awayScore": 41,
+      "homeScore": 34,
+      "ts": 17.62
+    },
+    {
+      "awayScore": 41,
+      "homeScore": 37,
+      "ts": 17.83
+    },
+    {
+      "awayScore": 43,
+      "homeScore": 37,
+      "ts": 18.43
+    },
+    {
+      "awayScore": 45,
+      "homeScore": 37,
+      "ts": 19.07
+    },
+    {
+      "awayScore": 45,
+      "homeScore": 40,
+      "ts": 19.33
+    },
+    {
+      "awayScore": 45,
+      "homeScore": 42,
+      "ts": 19.63
+    },
+    {
+      "awayScore": 46,
+      "homeScore": 42,
+      "ts": 19.95
+    },
+    {
+      "awayScore": 47,
+      "homeScore": 42,
+      "ts": 19.95
+    },
+    {
+      "awayScore": 47,
+      "homeScore": 44,
+      "ts": 20.53
+    },
+    {
+      "awayScore": 50,
+      "homeScore": 44,
+      "ts": 21.28
+    },
+    {
+      "awayScore": 52,
+      "homeScore": 44,
+      "ts": 22.32
+    },
+    {
+      "awayScore": 52,
+      "homeScore": 47,
+      "ts": 22.57
+    },
+    {
+      "awayScore": 52,
+      "homeScore": 49,
+      "ts": 23.2
+    },
+    {
+      "awayScore": 53,
+      "homeScore": 49,
+      "ts": 23.4
+    },
+    {
+      "awayScore": 54,
+      "homeScore": 49,
+      "ts": 23.4
+    },
+    {
+      "awayScore": 54,
+      "homeScore": 51,
+      "ts": 23.65
+    },
+    {
+      "awayScore": 56,
+      "homeScore": 51,
+      "ts": 24.85
+    },
+    {
+      "awayScore": 56,
+      "homeScore": 53,
+      "ts": 25.12
+    },
+    {
+      "awayScore": 58,
+      "homeScore": 53,
+      "ts": 25.35
+    },
+    {
+      "awayScore": 58,
+      "homeScore": 55,
+      "ts": 25.6
+    },
+    {
+      "awayScore": 58,
+      "homeScore": 57,
+      "ts": 26.15
+    },
+    {
+      "awayScore": 58,
+      "homeScore": 60,
+      "ts": 26.83
+    },
+    {
+      "awayScore": 60,
+      "homeScore": 60,
+      "ts": 27.12
+    },
+    {
+      "awayScore": 60,
+      "homeScore": 63,
+      "ts": 27.63
+    },
+    {
+      "awayScore": 60,
+      "homeScore": 65,
+      "ts": 28.15
+    },
+    {
+      "awayScore": 62,
+      "homeScore": 65,
+      "ts": 28.4
+    },
+    {
+      "awayScore": 62,
+      "homeScore": 67,
+      "ts": 28.65
+    },
+    {
+      "awayScore": 65,
+      "homeScore": 67,
+      "ts": 28.83
+    },
+    {
+      "awayScore": 68,
+      "homeScore": 67,
+      "ts": 30.53
+    },
+    {
+      "awayScore": 68,
+      "homeScore": 70,
+      "ts": 31.02
+    },
+    {
+      "awayScore": 70,
+      "homeScore": 70,
+      "ts": 31.73
+    },
+    {
+      "awayScore": 70,
+      "homeScore": 71,
+      "ts": 31.97
+    },
+    {
+      "awayScore": 70,
+      "homeScore": 72,
+      "ts": 31.97
+    },
+    {
+      "awayScore": 70,
+      "homeScore": 75,
+      "ts": 32.42
+    },
+    {
+      "awayScore": 72,
+      "homeScore": 75,
+      "ts": 32.88
+    },
+    {
+      "awayScore": 72,
+      "homeScore": 77,
+      "ts": 33.22
+    },
+    {
+      "awayScore": 72,
+      "homeScore": 78,
+      "ts": 33.22
+    },
+    {
+      "awayScore": 73,
+      "homeScore": 78,
+      "ts": 33.87
+    },
+    {
+      "awayScore": 74,
+      "homeScore": 78,
+      "ts": 33.87
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 78,
+      "ts": 34.2
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 81,
+      "ts": 36.23
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 82,
+      "ts": 36.67
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 83,
+      "ts": 36.67
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 84,
+      "ts": 37.33
+    },
+    {
+      "awayScore": 77,
+      "homeScore": 85,
+      "ts": 37.33
+    },
+    {
+      "awayScore": 79,
+      "homeScore": 85,
+      "ts": 37.58
+    },
+    {
+      "awayScore": 81,
+      "homeScore": 85,
+      "ts": 38.83
+    },
+    {
+      "awayScore": 81,
+      "homeScore": 87,
+      "ts": 39.22
+    },
+    {
+      "awayScore": 81,
+      "homeScore": 88,
+      "ts": 39.22
+    },
+    {
+      "awayScore": 81,
+      "homeScore": 90,
+      "ts": 39.78
+    },
+    {
+      "awayScore": 81,
+      "homeScore": 91,
+      "ts": 39.78
+    },
+    {
+      "awayScore": 83,
+      "homeScore": 91,
+      "ts": 40.12
+    },
+    {
+      "awayScore": 83,
+      "homeScore": 94,
+      "ts": 40.47
+    },
+    {
+      "awayScore": 83,
+      "homeScore": 96,
+      "ts": 41.12
+    },
+    {
+      "awayScore": 86,
+      "homeScore": 96,
+      "ts": 41.42
+    },
+    {
+      "awayScore": 86,
+      "homeScore": 98,
+      "ts": 42.37
+    },
+    {
+      "awayScore": 89,
+      "homeScore": 98,
+      "ts": 43.08
+    },
+    {
+      "awayScore": 89,
+      "homeScore": 99,
+      "ts": 44.37
+    },
+    {
+      "awayScore": 89,
+      "homeScore": 100,
+      "ts": 44.37
+    },
+    {
+      "awayScore": 92,
+      "homeScore": 100,
+      "ts": 44.55
+    },
+    {
+      "awayScore": 92,
+      "homeScore": 101,
+      "ts": 44.8
+    },
+    {
+      "awayScore": 94,
+      "homeScore": 101,
+      "ts": 45.58
+    },
+    {
+      "awayScore": 94,
+      "homeScore": 102,
+      "ts": 46.02
+    },
+    {
+      "awayScore": 95,
+      "homeScore": 102,
+      "ts": 46.2
+    },
+    {
+      "awayScore": 96,
+      "homeScore": 102,
+      "ts": 46.2
+    },
+    {
+      "awayScore": 96,
+      "homeScore": 104,
+      "ts": 46.58
+    },
+    {
+      "awayScore": 99,
+      "homeScore": 104,
+      "ts": 46.78
+    },
+    {
+      "awayScore": 99,
+      "homeScore": 106,
+      "ts": 47.1
+    },
+    {
+      "awayScore": 99,
+      "homeScore": 107,
+      "ts": 47.42
+    },
+    {
+      "awayScore": 99,
+      "homeScore": 108,
+      "ts": 47.42
+    },
+    {
+      "awayScore": 99,
+      "homeScore": 109,
+      "ts": 47.57
+    },
+    {
+      "awayScore": 102,
+      "homeScore": 109,
+      "ts": 47.67
+    },
+    {
+      "awayScore": 102,
+      "homeScore": 110,
+      "ts": 47.83
+    },
+    {
+      "awayScore": 105,
+      "homeScore": 110,
+      "ts": 47.97
+    }
+  ]
+}
